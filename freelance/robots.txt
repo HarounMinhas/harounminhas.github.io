@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://harounminhas.be/sitemap.xml

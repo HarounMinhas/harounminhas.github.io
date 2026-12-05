@@ -363,7 +363,7 @@ if (backButton) {
             window.history.back();
             return;
         }
-        window.location.href = 'https://harounminhas.be';
+        window.location.href = '/apps/';
     });
 }
 
